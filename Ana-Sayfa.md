@@ -1,0 +1,1 @@
+-Düzenlemedim daha buraya search eklicem-
